@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04140f">
+<meta name="description" content="بیوانفورماتیک — نقشه‌راه مرحله‌ای SACE با آزمون تشخیصی و مسیر ادامه.">
+<meta property="og:title" content="BIOINFORMATICS | SACE Roadmap">
+<meta property="og:description" content="پل بین آزمایشگاه زیست‌فناوری پردیس و کد. جریان مرکزی و قالب‌های داده را می‌فهمی، با لینوکس و Biopython کار می‌کنی، هم‌ترازی و NGS را عملی می‌کنی و در ">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-bioinformatics/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-bioinformatics/">
+<title>BIOINFORMATICS Roadmap | SACE</title>
+<style>
+:root{color-scheme:dark;--bg:#04140f;--panel:#0a231b;--panel2:#0e2d23;--line:#1d4536;--text:#eafaf2;--muted:#93b8a8;--accent:#3ddc97;--radius:20px;--ink:#04140f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:radial-gradient(ellipse at 84% 0%,#0e2d23 0,transparent 36rem),radial-gradient(ellipse at 6% 42%,#0a231b 0,transparent 32rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#04140f 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.06em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;font-size:19px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right;direction:rtl}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 8px}
+.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right;margin:0}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.35;margin:10px 0 14px}
+.hero-copy{color:var(--muted);max-width:780px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 13px;font-size:12px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 30px}
+.cta{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border-radius:12px;padding:11px 24px}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.section{padding:42px 0}
+.section.alt{background:color-mix(in srgb,var(--panel) 42%,transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
+.card p{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px;margin:0}
+.card li{margin:4px 0}
+.lvl{display:inline-block;margin-top:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11px;color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:right;vertical-align:top}
+th{background:var(--panel2);color:var(--accent);font-weight:700}
+td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.sources a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.sources a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12.5px}
+footer a{color:var(--accent)}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:44px 0 4px}
+  .section{padding:32px 0}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · بیوانفورماتیک</span><b>sace-roadmap-bioinformatics</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">🧬</span><span>BIOINFORMATICS<small>بیوانفورماتیک</small></span></a>
+<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
+<a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-bioinformatics">GitHub</a>
+</div></header>
+
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a></nav>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">SACE ROADMAP · بیوانفورماتیک</p>
+<h1>از نمونه تا داده؛<br>از داده تا کشف.</h1>
+<p class="hero-copy">پل بین آزمایشگاه زیست‌فناوری پردیس و کد. جریان مرکزی و قالب‌های داده را می‌فهمی، با لینوکس و Biopython کار می‌کنی، هم‌ترازی و NGS را عملی می‌کنی و در پایان یک مطالعهٔ کوچک بازتولیدپذیر تحویل می‌دهی. همهٔ ابزارها آزاد و بیشترشان روی لپ‌تاپ اجرا می‌شوند.</p>
+<div class="pills"><span class="pill">Galaxy</span><span class="pill">Biopython</span><span class="pill">SAMtools</span><span class="pill">Rosalind</span><span class="pill">Ensembl</span><span class="pill">RNA-seq</span></div>
+<div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></div>
+</div></section>
+<section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «بیوانفورماتیک» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>زیست‌شناسی دبیرستان</b><span>DNA، RNA و پروتئین را در حد کتاب درسی بدانی کافی است؛ بقیه در مرحلهٔ ۰ ساخته می‌شود.</span></li><li><b>یک لپ‌تاپ ۸ گیگی</b><span>داده‌های تمرینی کوچک‌اند؛ پایپ‌لاین سنگین اختیاری و روی سرور آزمایشگاه است.</span></li><li><b>لینوکس در حد دستور پایه</b><span>اگر نداری، مسیر لینوکس مرحلهٔ ۲ را قبلش ببین؛ اینجا لازمش داری.</span></li><li><b>همکاری با آزمایشگاه زیست‌فناوری</b><span>برای مرحلهٔ پایانی: نمونه/داده واقعی با تأیید استاد و رعایت اخلاق پژوهش.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">۸ مرحله + پروژه پایانی</span><span class="sace-tag">ابزار رایگان: Galaxy، Biopython، Rosalind</span><span class="sace-tag">پل به آزمایشگاه زیست‌فناوری پردیس</span></div></section>
+
+<section class="section" id="roadmap"><div class="wrap">
+<h2>نقشهٔ مرحله‌به‌مرحله</h2>
+<p class="lead">هر مرحله یک خروجی قابل نشان دادن دارد. سطح هر کارت نوشته شده تا بدانی از کجا وارد شوی؛ اگر جا ماندی، آزمون تشخیصی پایین صفحه دقیقاً می‌گوید کدام مفهوم را باید اول رفع کنی.</p>
+<div class="grid"><article class="card"><span class="num">00</span><h3>زیست به زبان داده</h3><p>DNA، RNA، پروتئین و قالب‌هایی که این‌ها را حمل می‌کنند.</p><ul><li>جریان مرکزی و مفاهیم پایه</li><li>FASTA/FASTQ/GFF/VCF و تفاوتشان</li><li>جست‌وجو در NCBI و Ensembl با یک ژن واقعی</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">01</span><h3>لینوکس و پایتون برای زیست‌داده</h3><p>دادهٔ زیستی بزرگ است؛ ابزار درست، خط فرمان است.</p><ul><li>پردازش جریانی فایل‌های چند گیگی</li><li>Biopython: توالی، ترجمه، پارس</li><li>محیط Conda/Bioconda قابل تکرار</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">02</span><h3>الگوریتم‌های توالی و هم‌ترازی</h3><p>از برنامه‌ریزی پویا تا BLAST و Rosalind.</p><ul><li>Needleman-Wunsch و جریمهٔ gap</li><li>هم‌ترازی محلی و heuristic</li><li>حل ۲۰ مسئلهٔ Rosalind</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">03</span><h3>پایپ‌لاین NGS</h3><p>از خوانش خام تا BAM تمیز.</p><ul><li>FastQC و fastp</li><li>bwa/minimap2 و samtools</li><li>پرچم‌ها و CIGAR در SAM/BAM</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">04</span><h3>واریانت و تفسیر</h3><p>VCF، فیلتر و تفسیر محتاطانه.</p><ul><li>bcftools و فراخوانی واریانت</li><li>پوشش، کیفیت و مرجع درست</li><li>مرز تفسیر: پژوهش در برابر بالین</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">05</span><h3>بیان ژن و RNA-seq</h3><p>شمارش، نرمال‌سازی و آزمون آماری درست.</p><ul><li>featureCounts و آنوتیشن</li><li>نرمال‌سازی و DESeq2/pydeseq2</li><li>طراحی آزمایش و تکرار زیستی</li></ul><span class="lvl">میانی تا پیشرفته</span></article><article class="card"><span class="num">06</span><h3>ساختار، فیلوژنی و آلفافولد</h3><p>ساختن درخت و خواندن ساختار پیش‌بینی‌شده.</p><ul><li>MAFFT و IQ-TREE</li><li>طول شاخه و بوت‌استرپ</li><li>AlphaFold DB و محدودیت‌هایش</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">07</span><h3>چند-اومیکس، ML و اخلاق</h3><p>وقتی چند لایه داده را کنار هم می‌گذاری.</p><ul><li>ادغام داده و کاهش بُعد</li><li>بیش‌برازش و اعتبارسنجی متقابل</li><li>گمنام‌سازی و حاکمیت دادهٔ انسانی</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">CAP</span><h3>پروژهٔ پایانی: مطالعهٔ کوچک</h3><p>داده + اسکریپت + گزارش روش‌ها + محدودیت‌ها.</p><ul><li>انتخاب یک مجموعه‌دادهٔ آزاد</li><li>ورک‌فلوی اجراشدنی و قفل‌شده</li><li>گزارش قابل بازتولید برای دیگری</li></ul><span class="lvl">پایانی</span></article></div>
+</div></section>
+
+<section class="section alt" id="projects"><div class="wrap">
+<h2>پروژه‌های عملی</h2>
+<p class="lead">مفهوم بدون ساخت، فراموش می‌شود. این‌ها حداقلِ قابل ارائه برای پورتفولیو هستند.</p>
+<div class="grid"><article class="card"><h3>ژن من</h3><p>یک ژن انتخاب کن و از توالی تا واریانت‌های شناخته‌شده را مستند کن.</p></article><article class="card"><h3>QC خوانش واقعی</h3><p>یک ران NGS آزاد را با FastQC/fastp تمیز کن و قبل/بعد را گزارش بده.</p></article><article class="card"><h3>درخت یک خانوادهٔ پروتئینی</h3><p>MAFFT + IQ-TREE و تفسیر شاخه‌ها.</p></article><article class="card"><h3>بیان افتراقی</h3><p>یک دادهٔ RNA-seq کوچک و فهرست ژن‌های معنادار با اصلاح آزمون.</p></article></div>
+</div></section>
+
+<section class="section" id="rules"><div class="wrap">
+<h2>قاعده‌های کار</h2>
+<p class="lead">این قاعده‌ها برای ایمنی، صداقت فنی و بازتولیدپذیری‌اند؛ نه برای سخت‌گیری بی‌دلیل.</p>
+<div class="tablewrap"><table><thead><tr><th>قاعده</th><th>چرا</th></tr></thead><tbody><tr><td>بازتولیدپذیری شرط است</td><td>هر نتیجه باید با اسکریپت و نسخهٔ ابزار همراه باشد؛ نوت‌بوک بدون محیط، کافی نیست.</td></tr><tr><td>دادهٔ واقعی، مجوز واقعی</td><td>هر مجموعه‌داده با مجوز و منبع مشخص؛ دادهٔ انسانی گمنام و محدود.</td></tr><tr><td>بدون ادعای بالینی</td><td>این مسیر پژوهشی است؛ تفسیر تشخیصی خارج از دامنه و مجاز نیست.</td></tr><tr><td>همکاری با آزمایشگاه</td><td>کار با نمونه فقط با تأیید استاد و رعایت پروتکل ایمنی/اخلاق.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="section alt" id="sources"><div class="wrap">
+<h2>منابع آزاد</h2>
+<p class="lead">مرجع مطالعه، نه محتوای کپی‌شده. مجوز هر منبع را جدا رعایت کن.</p>
+<ul class="sources"><li><a href="https://training.galaxyproject.org/" target="_blank" rel="noopener noreferrer">Galaxy Training ↗</a></li><li><a href="https://rosalind.info/problems/list-view/" target="_blank" rel="noopener noreferrer">Rosalind ↗</a></li><li><a href="https://biopython.org/" target="_blank" rel="noopener noreferrer">Biopython ↗</a></li><li><a href="https://training.ensembl.org/" target="_blank" rel="noopener noreferrer">Ensembl Training ↗</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/" target="_blank" rel="noopener noreferrer">NCBI Bookshelf ↗</a></li><li><a href="https://www.biostarhandbook.com/" target="_blank" rel="noopener noreferrer">Biostars Handbook ↗</a></li></ul>
+</div></section>
+
+<section class="sace-diag" id="sace-diag"></section><section class="sace-next" id="next-steps"><p class="sace-eyebrow">WHERE TO CONTINUE</p><h2>از اینجا کجا ادامه بدهی؟ — محبوب‌ترین شاخه‌ها</h2><p class="sace-sub">پایان این مسیر، شروع یک کار واقعی است. این شاخه‌ها پرکاربردترین ادامه‌های همین مسیرند — و در کارگاه‌های SACE به هم وصل می‌شوند.</p><div class="sace-links"><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-biomedical/"><b>ژنومیک بالینی و مشاوره</b><span>مرز پژوهش و کاربرد بالینی؛ فقط با نظارت متخصص و بدون ادعای تشخیص.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-everyday-ai/"><b>یادگیری ماشین روی دادهٔ زیستی</b><span>مدل‌های پیش‌بینی و ارزیابی درست؛ ادامه در Everyday AI مرحلهٔ m5.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-special-ops/"><b>پایپ‌لاین تکرارپذیر</b><span>بسته‌بندی ورک‌فلو با Docker/Nextflow در Special Ops.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-hub/programs/"><b>کارگاه: از نمونه تا گزارش</b><span>همکاری با آزمایشگاه زیست‌فناوری پردیس برای یک چرخهٔ کامل.</span></a></div></section></main>
+
+<footer><div class="wrap">
+<p><b>SACE · بیوانفورماتیک</b> — بخشی از اکوسیستم یادگیری انجمن علمی مهندسی کامپیوتر. وضعیت برنامه پیشنهادی است و تصویب رسمی نیست.</p>
+<p><a href="https://shaiinarab.github.io/sace-hub/programs/">همهٔ مسیرها</a> · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://github.com/Shaiinarab/sace-roadmap-bioinformatics">مخزن</a></p>
+</div></footer>
+<script>window.SACE_DIAG={"title": "آزمون تشخیصی مسیر — اول جایت را پیدا کن، بعد شروع کن", "intro": "به هر مرحله‌ای که بلد نیستی صادقانه «نمی‌دانم» بزن. نتیجه می‌گوید: تازه شروع می‌کنی، وسط مسیری، در آخرین ایستگاهی، یا روی یک مفهوم مشخص گیر کرده‌ای — و دقیقاً همان مفهوم کجاست.", "stages": [{"num": "00", "title": "زیست به زبان داده", "qs": [{"q": "وظیفهٔ اصلی ریبوزوم در جریان مرکزی چیست؟", "opts": ["تکثیر DNA", "ترجمهٔ mRNA به زنجیرهٔ آمینواسید", "ساخت غشا", "ذخیرهٔ انرژی"], "a": 1, "concept": "ترجمه و جریان مرکزی"}, {"q": "فرمت FASTQ چه چیزی بیشتر از FASTA دارد؟", "opts": ["نام ژن", "کیفیت هر باز به‌صورت کاراکتر", "تاریخ نمونه‌گیری", "ترجمهٔ پروتئین"], "a": 1, "concept": "نمرهٔ کیفیت در FASTQ"}]}, {"num": "01", "title": "لینوکس و پایتون برای زیست‌داده", "qs": [{"q": "برای کار با فایل‌های بزرگ توالی، چرا ابزار خط فرمان بهتر از باز کردن در اکسل است؟", "opts": ["اکسل دقیق‌تر است", "جریان‌پذیری و حافظهٔ کم؛ پردازش خط‌به‌خط روی گیگابایت داده", "اکسل فارسی را نمی‌فهمد", "هیچ فرقی ندارد"], "a": 1, "concept": "پردازش جریانی داده‌های بزرگ"}, {"q": "Biopython برای چه کاری مناسب است؟", "opts": ["طراحی مدار", "خواندن/نوشتن توالی و کار با ساختارها و پایگاه‌داده‌ها", "ویرایش تصویر", "مدیریت بسته‌های سیستمی"], "a": 1, "concept": "نقش Biopython"}]}, {"num": "02", "title": "الگوریتم‌های توالی و هم‌ترازی", "qs": [{"q": "در هم‌ترازی سراسری (Needleman-Wunsch) جریمهٔ gap برای چیست؟", "opts": ["سرعت بیشتر", "مدل‌کردن حذف/درج در تکامل و جلوگیری از هم‌ترازی بی‌معنا", "رنگ‌بندی خروجی", "کاهش حافظه"], "a": 1, "concept": "جریمهٔ gap در برنامه‌ریزی پویا"}, {"q": "BLAST چه نوع جست‌وجویی است؟", "opts": ["هم‌ترازی محلی سریع با heuristic", "هم‌ترازی سراسری دقیق", "ترجمهٔ پروتئین", "خوشه‌بندی"], "a": 0, "concept": "هم‌ترازی محلی و heuristic"}]}, {"num": "03", "title": "پایپ‌لاین NGS: از خوانش خام تا BAM", "qs": [{"q": "FastQC چه چیزی را گزارش می‌دهد؟", "opts": ["توالی پروتئین", "کیفیت خوانش‌ها در هر موقعیت و هشدارهای کیفیت", "تعداد ژن", "نوع بافت"], "a": 1, "concept": "کنترل کیفیت خوانش"}, {"q": "خروجی هم‌ترازی در قالب SAM/BAM چه چیزی نگه می‌دارد؟", "opts": ["فقط توالی خوانش", "موقعیت هم‌ترازی، CIGAR، کیفیت و پرچم‌ها", "فقط نام نمونه", "نمودار کیفیت"], "a": 1, "concept": "ساختار SAM/BAM"}]}, {"num": "04", "title": "واریانت و تفسیر آن", "qs": [{"q": "VCF برای چیست؟", "opts": ["ذخیرهٔ تصویر", "ثبت واریانت‌ها نسبت به ژنوم مرجع", "هم‌ترازی خوانش", "کیفیت خوانش"], "a": 1, "concept": "قالب VCF"}, {"q": "پیش از هر تفسیر واریانت، اولین چک روی نمونه چیست؟", "opts": ["رنگ نمودار", "کیفیت پوشش (depth) و هم‌ترازی درست به ژنوم مرجع صحیح", "نسخهٔ پایتون", "نام فایل"], "a": 1, "concept": "پوشش و مرجع صحیح"}]}, {"num": "05", "title": "بیان ژن و RNA-seq", "qs": [{"q": "در شمارش خوانش‌ها با featureCounts چه چیزی شمرده می‌شود؟", "opts": ["تعداد نمونه", "خوانش‌های منطبق بر هر ژن/اگزون", "تعداد واریانت", "طول ژنوم"], "a": 1, "concept": "شمارش خوانش روی آنوتیشن"}, {"q": "چرا برای مقایسهٔ نمونه‌ها نرمال‌سازی لازم است؟", "opts": ["چون فایل‌ها بزرگ‌اند", "چون عمق توالی‌یابی و طول ژن نتایج خام را قابل‌مقایسه نمی‌گذارد", "چون پایتون لازم دارد", "چون رنگ‌ها فرق دارند"], "a": 1, "concept": "نرمال‌سازی بیان"}]}, {"num": "06", "title": "ساختار، فیلوژنی و آلفافولد", "qs": [{"q": "در درخت فیلوژنتیک، طول شاخه معمولاً چه چیزی را نشان می‌دهد؟", "opts": ["تعداد گونه", "میزان تغییر تکاملی", "سن زمین", "تعداد ژن"], "a": 1, "concept": "فاصلهٔ تکاملی"}, {"q": "پایگاه AlphaFold DB چه چیزی می‌دهد؟", "opts": ["توالی خام", "ساختار سه‌بعدی پیش‌بینی‌شده برای پروتئین‌های شناخته‌شده", "نمودار بیان", "واریانت"], "a": 1, "concept": "ساختار پیش‌بینی‌شده"}]}, {"num": "07", "title": "چند-اومیکس، یادگیری ماشین و پایانی", "qs": [{"q": "در تحلیل بیان با نمونه‌های کم، بزرگ‌ترین خطر آماری چیست؟", "opts": ["سرعت پایین", "بیش‌برازش و مثبت کاذب؛ نیاز به اعتبارسنجی متقابل و اصلاح آزمون", "رنگ نمودار", "نصب بسته"], "a": 1, "concept": "بیش‌برازش در دادهٔ کم‌نمونه"}, {"q": "قاعدهٔ اخلاقی کار با دادهٔ انسانی چیست؟", "opts": ["داده را عمومی کن", "گمنام‌سازی، رضایت/مجوز و نگه‌داری امن؛ بدون بازشناسایی فرد", "فقط اسم را حذف کن", "اشتراک در گروه چت"], "a": 1, "concept": "اخلاق و حریم دادهٔ زیستی"}]}, {"num": "CAP", "title": "پروژهٔ پایانی: یک مطالعهٔ کوچک و بازتولیدپذیر", "qs": [{"q": "حداقل معیار پذیرش پروژهٔ بیوانفورماتیک چیست؟", "opts": ["یک نمودار زیبا", "داده + اسکریپت/ورک‌فلو + گزارش روش‌ها + محدودیت‌ها که فرد دیگر بتواند بازتولید کند", "ارسال فایل اکسل", "خلاصهٔ شفاهی"], "a": 1, "concept": "بازتولیدپذیری مطالعه"}]}], "nextLinks": [{"t": "ژنومیک بالینی و مشاوره", "href": "https://shaiinarab.github.io/sace-roadmap-biomedical/", "d": "مرز پژوهش و کاربرد بالینی؛ فقط با نظارت متخصص و بدون ادعای تشخیص."}, {"t": "یادگیری ماشین روی دادهٔ زیستی", "href": "https://shaiinarab.github.io/sace-roadmap-everyday-ai/", "d": "مدل‌های پیش‌بینی و ارزیابی درست؛ ادامه در Everyday AI مرحلهٔ m5."}, {"t": "پایپ‌لاین تکرارپذیر", "href": "https://shaiinarab.github.io/sace-roadmap-special-ops/", "d": "بسته‌بندی ورک‌فلو با Docker/Nextflow در Special Ops."}, {"t": "کارگاه: از نمونه تا گزارش", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "همکاری با آزمایشگاه زیست‌فناوری پردیس برای یک چرخهٔ کامل."}]};</script><script src="./assets/sace-diag.js"></script></body>
+</html>
