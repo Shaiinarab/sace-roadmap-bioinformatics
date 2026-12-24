@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # BIOINFORMATICS Roadmap | SACE — agent instructions
 
-Repo `sace-roadmap-bioinformatics` (folder `roadmaps/bioinformatics-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-bioinformatics` (folder `association/roadmaps/bioinformatics-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
